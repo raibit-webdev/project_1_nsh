@@ -1,0 +1,42 @@
+/* Custom subtle botanical textures & smooth transitions */
+    body {
+      background-color: #182B20;
+      color: #182B20;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .editorial-heading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.02em;
+    }
+
+    .botanical-shadow {
+      box-shadow: 0 24px 60px -15px rgba(24, 43, 32, 0.08);
+    }
+
+    .glass-pill {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    /* Subtle floating animation for editorial badges */
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-6px) rotate(-1deg); }
+    }
+    .float-badge {
+      animation: gentleFloat 6s ease-in-out infinite;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #182B20;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #5E7563;
+      border-radius: 9999px;
+    }
